@@ -144,7 +144,7 @@ async fn resolve_host_binary(options: &Options, game_root: &Path) -> Result<Path
 
     let urls = candidate_host_urls(options);
     if !urls.is_empty() {
-        let client = reqwest::Client::builder()
+        let client = crate::proxy::client_builder()
             .connect_timeout(std::time::Duration::from_secs(15))
             .timeout(std::time::Duration::from_secs(60))
             .build()?;

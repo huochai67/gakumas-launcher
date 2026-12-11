@@ -23,11 +23,12 @@
   "host": "/path/to/gakumas.exe",
   "host_url": "https://github.com/huochai67/gakumas-launcher/releases/latest/download/gakumas.exe",
   "wine": "wine",
-  "wine_prefix": "/path/to/wineprefix"
+  "wine_prefix": "/path/to/wineprefix",
+  "proxy": "http://127.0.0.1:7890"
 }
 ```
 
-（其中 `dir` 兼容别名 `game_dir`，`profile_base_url` 兼容别名 `profile_repo` / `profile_url`。）
+（其中 `dir` 兼容别名 `game_dir`，`profile_base_url` 兼容别名 `profile_repo` / `profile_url`；`proxy` 优先级最高：`config.json` > 环境变量 > Windows 系统代理 > 直连，支持 `http://`、`https://`、`socks5://`、`socks5h://`、`host:port` 以及 `"direct"` / `"none"` 强制直连。）
 
 ## 用法
 

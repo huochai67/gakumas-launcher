@@ -28,6 +28,7 @@ pub struct AppConfig {
     pub host_url: Option<String>,
     pub wine: Option<PathBuf>,
     pub wine_prefix: Option<PathBuf>,
+    pub proxy: Option<String>,
 }
 
 #[derive(Clone, Debug, Serialize, Deserialize)]

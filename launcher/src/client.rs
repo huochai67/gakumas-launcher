@@ -19,7 +19,7 @@ pub struct DmmClient {
 impl DmmClient {
     pub fn new(base_url: &str, token: Option<AccessTokenInfo>) -> Result<Self, DynError> {
         let base_url = Url::parse(&format!("{}/", base_url.trim_end_matches('/')))?;
-        let http = Client::builder()
+        let http = crate::proxy::client_builder()
             .user_agent("DMMGamePlayer5-Win/5.5.19")
             .build()?;
         Ok(Self {

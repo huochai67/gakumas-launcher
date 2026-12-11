@@ -4,7 +4,6 @@ use std::{
     path::{Path, PathBuf},
 };
 
-use reqwest::Client;
 use serde::Deserialize;
 use url::Url;
 
@@ -62,7 +61,7 @@ pub async fn resolve(
 
 async fn download_remote_profile(raw_base: &str, packed_sha256: &str) -> Result<Profile, DynError> {
     let base = Url::parse(&format!("{}/", raw_base.trim_end_matches('/')))?;
-    let http = Client::new();
+    let http = crate::proxy::client_builder().build()?;
     let status: Status = http
         .get(base.join("status.json")?)
         .send()

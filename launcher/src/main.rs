@@ -5,6 +5,7 @@ mod hardware;
 mod host;
 mod models;
 mod profile;
+mod proxy;
 mod runtime;
 mod token;
 
@@ -82,6 +83,7 @@ fn main() {
 async fn run() -> Result<(), DynError> {
     let mut cli = Cli::parse();
     let config = token::load_config()?;
+    proxy::configure(config.proxy.as_deref())?;
     cli.runtime.apply_config(&config);
     let game_dir = cli
         .dir
