@@ -1,0 +1,47 @@
+{
+  "packed_sha256": "6ded056b4ad703225018429e24cdaec81d1299d2f5e610fd98df5e249df62257",
+  "backend": "aes256",
+  "stage1": {
+    "header": [
+      2454860034,
+      1313754955,
+      7004,
+      208084992,
+      1248,
+      963248,
+      208893440,
+      160
+    ],
+    "dest_rva": 208084992,
+    "chunk": 816640,
+    "tail": 146608,
+    "written": [
+      208084992,
+      209048240
+    ]
+  },
+  "records": {
+    "count": 50078,
+    "sha256": "00cb1f1bf2437c9abaf4a481a006f49e131d1fe6fc34c1a3079259c3421e1050"
+  },
+  "key": {
+    "sha256": "2b90f37375f223d679a0ede51332672c7744314ce1439d8298102da8f2ee8ddf"
+  },
+  "sbox": {
+    "sha256": "888446428bf54e0ee1680eec2f8238d524312e8ddb491f83c6214b28685f5762"
+  },
+  "pass3": {
+    "entries": 1428,
+    "sha256": "28643dd2c4042d76516cc99b4c8584020109cac1fefd9c55fdce5f11c5bcb512"
+  },
+  "payload": 968592,
+  "helper": null,
+  "decode": {
+    "records": 50078,
+    "valid": 50078,
+    "invalid": 0,
+    "compared": 0,
+    "matched": 0,
+    "cursor_end": 114968580
+  }
+}

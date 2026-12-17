@@ -1,7 +1,7 @@
 {
   "version": "3.7.2",
   "updated_at": "2026-12-17T05:25:19+00:00",
-  "decrypted": false,
-  "profile": null,
+  "decrypted": true,
+  "profile": "profile/3.7.2",
   "packed_sha256": "6ded056b4ad703225018429e24cdaec81d1299d2f5e610fd98df5e249df62257"
 }
